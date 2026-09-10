@@ -56,4 +56,3 @@ Join a Discord voice channel and run `/play`.
 ## License
 
 Released under the MIT License. This project is unofficial and is not affiliated with KRFH.
-
