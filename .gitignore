@@ -1,0 +1,9 @@
+# Secrets
+.env
+
+# Virtual environment
+.venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
